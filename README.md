@@ -29,6 +29,24 @@ const land = topojson.feature(world, world.objects.land);
 
 <img src="img/countries.png" width=480>
 
+## Maintenance
+
+The files in `world/` are the published files: edit them in this repository. Then run the tests:
+
+```sh
+npm test
+```
+
+The tests check that no arc has a segment of length zero, that every ring has an area and the winding order that d3 expects, and that no two segments cross or overlap.
+
+If the files are rebuilt, simplification can collapse small rings to a single point. To remove them, run:
+
+```sh
+node bin/fix-collapsed-arcs.mjs world/110m.json world/50m.json
+```
+
+To release a new version, run `npm version patch` (or `minor`, `major`), push the commit and the tag, then publish a GitHub release for the tag. The [publish workflow](.github/workflows/publish.yml) runs the tests and publishes the package to npm with [trusted publishing](https://docs.npmjs.com/trusted-publishers), without a token.
+
 ## Credits
 
 The hard work has been done by the team

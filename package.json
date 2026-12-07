@@ -12,5 +12,12 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Fil/visionscarto-world-atlas.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "d3-geo": "^3.1.2"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "visionscarto-world-atlas",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Derived from mbostock's world-atlas: Pre-built TopoJSON from Natural Earth.",
   "license": "BSD-3-Clause",
   "homepage": "https://github.com/visionscarto/world-atlas",

@@ -45,6 +45,12 @@ If the files are rebuilt, simplification can collapse small rings to a single po
 node bin/fix-collapsed-arcs.mjs world/110m.json world/50m.json
 ```
 
+Natural Earth draws the border between Cyprus and N. Cyprus in its 110m file with the detail of its 50m file. To simplify it, run:
+
+```sh
+node bin/simplify-cyprus.mjs
+```
+
 To release a new version, run `npm version patch` (or `minor`, `major`), push the commit and the tag, then publish a GitHub release for the tag. The [publish workflow](.github/workflows/publish.yml) runs the tests and publishes the package to npm with [trusted publishing](https://docs.npmjs.com/trusted-publishers), without a token.
 
 ## Credits
